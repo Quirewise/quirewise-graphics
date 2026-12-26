@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.21)
+project(QuirewiseGraphicsInstalledConsumer LANGUAGES C CXX)
+find_package(QuirewiseGraphics CONFIG REQUIRED)
+add_executable(consumer_c consumer.c)
+target_link_libraries(consumer_c PRIVATE Quirewise::Graphics)
+add_executable(consumer_cpp consumer.cpp)
+target_link_libraries(consumer_cpp PRIVATE Quirewise::Graphics)
